@@ -13,6 +13,15 @@
 - `StackTile` and `Dishes`
 - `SubLayout` and `Groups`
 
+## Deprecate
+
+- `Cross`
+- `Dwindle` (see *Possibly able to merge* too)
+- `Mosaic` (see *Possibly able to merge* too)
+- `OneBig`
+- `Roledex`
+
+
 # Other things
 
 - rewrite `X.L.OnHost` and make it an utility
@@ -22,11 +31,3 @@
 - `X.L.LayoutScreens` -> `X.U.LayoutScreens`
 - `X.L.Monitor` -> `X.U.Monitor`
 - `X.L.ResizableTile` -> `X.L.ResizableTall` 
-
-## Deprecate
-
-- `Cross`
-- `Dwindle` (see *Possibly able to merge* too)
-- `Mosaic` (see *Possibly able to merge* too)
-- `OneBig`
-- `Roledex`
