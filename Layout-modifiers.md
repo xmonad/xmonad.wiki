@@ -1,5 +1,3 @@
-# Layout modifiers
-
 These are all layout modifiers in `XMonad.Layout`:
 
 ## AutoMaster.hs
