@@ -1,4 +1,4 @@
-# Possibly able to merge
+## Possibly able to merge
 
 - split `Dwindle`'s three layouts up:
   - possible to merge layout `Spiral` with `Spiral`
@@ -22,7 +22,7 @@
 - `Roledex`
 
 
-# Other things
+## Other things
 
 - rewrite `X.L.OnHost` and make it an utility
 - make `PositionStoreFloat` an example of `X.H.PositionStoreHooks`
