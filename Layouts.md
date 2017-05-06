@@ -1,6 +1,4 @@
-# Layouts
-
-These are all layouts in `XMonad.Layouts` with a short description. This is just a first pass through all the layouts, so it only (at least mostly) contains the information from the module's header, there's still more information in `$description`. Additionally I included a line `myLayout = ...` to prepare for a semi-automatic screenshot session:
+These are all layouts in `XMonad.Layout` with a short description. This is just a first pass through all the layouts, so it only (at least mostly) contains the information from the module's header, there's still more information in `$description`. Additionally I included a line `myLayout = ...` to prepare for a semi-automatic screenshot session:
 
 ## Accordion.hs
 
