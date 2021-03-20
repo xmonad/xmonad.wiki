@@ -35,7 +35,7 @@ These are all layout modifiers in `XMonad.Layout`:
 Layout modifier that will make a layout increase the size of the window
 that has focus.
 
-<img alt="Magnifier.hs" src="https://user-images.githubusercontent.com/50166980/108524842-c5f69380-72cf-11eb-9fd6-b0bf67b13ed6.png" width="300">
+<img alt="Magnifier.hs" src="https://user-images.githubusercontent.com/50166980/108524842-c5f69380-72cf-11eb-9fd6-b0bf67b13ed6.png" width="350">
 
 ## Master.hs
 ## Maximize.hs
