@@ -1,5 +1,3 @@
-{{xmonad}}
-
 '''xmonad: a tiling window manager'''
 
 This is the [http://xmonad.org xmonad] users' wiki.
@@ -75,7 +73,5 @@ Alternative cheatsheet ([http://julien.vaubourg.com/files/xmonad_cheatsheet.pdf 
 * [http://xmonad.org/press.html blog articles about xmonad]
 * [http://xmonad.wordpress.com xmonad blog feed]
 * [http://wiki.gentoo.org/wiki/Xmonad xmonad on Gentoo]
-
-[[Category:XMonad]]
 
 [[Image:xmonad-lambdacat.jpg|right|300px]]
