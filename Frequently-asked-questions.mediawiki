@@ -1,4 +1,4 @@
-[[images/Xmonad.png|xmonad]]
+[[images/Xmonad-logo-small.png|left|xmonad]]
 ''xmonad: frequently asked questions''
 
 ''For configuration tricks, and using xmonad.hs, see [[Xmonad/General_xmonad.hs_config_tips]]''.
