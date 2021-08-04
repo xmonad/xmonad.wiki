@@ -1,3 +1,4 @@
+!(xmonad)[images/Xmonad-logo-small.png] [https://xmonad.org xmonad]
 '''xmonad: a tiling window manager'''
 
 This is the [http://xmonad.org xmonad] users' wiki.
@@ -58,12 +59,11 @@ This is the [http://xmonad.org xmonad] users' wiki.
 
 ===Keybindings cheatsheets===
 Classical ([http://haskell.org/haskellwiki/Image:Xmbindings.svg Inkscape svg version] to modify with your custom bindings):
-
-<gallery>Image: Xmbindings.png</gallery>
+(XMonad bindings cheatsheet)[images/notyet.png]
 
 Alternative cheatsheet ([http://julien.vaubourg.com/files/xmonad_cheatsheet.pdf PDF], [http://julien.vaubourg.com/files/xmonad_cheatsheet.png PNG], [http://julien.vaubourg.com/files/xmonad_cheatsheet.svg SVG]):
 
-<gallery>Image: Xmonad_cheatsheet_thumb.png‎</gallery>
+(XMonad alternative cheatsheet)[images/320px-Xmonad_cheatsheet_thumb.png]
 
 === External documentation ===
 
@@ -74,4 +74,4 @@ Alternative cheatsheet ([http://julien.vaubourg.com/files/xmonad_cheatsheet.pdf 
 * [http://xmonad.wordpress.com xmonad blog feed]
 * [http://wiki.gentoo.org/wiki/Xmonad xmonad on Gentoo]
 
-[[Image:xmonad-lambdacat.jpg|right|300px]]
+(xmonad lambdacat)[images/Xmonad-lambdacat.jpg]
