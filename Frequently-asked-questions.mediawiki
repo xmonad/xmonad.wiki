@@ -1,13 +1,13 @@
 [[images/Xmonad-logo-small.png|left|xmonad]]
 ''xmonad: frequently asked questions''
 
-''For configuration tricks, and using xmonad.hs, see [[Xmonad/General_xmonad.hs_config_tips]]''.
+''For configuration tricks, and using xmonad.hs, see [[General_xmonad.hs_config_tips]]''.
 
 ''For more documentation, see'':
 
 * [http://xmonad.org/intro.html Building xmonad]
 * [http://xmonad.org/contrib.html Configuring and extending xmonad]
-* [http://xmonad.org/xmonad-docs/xmonad-contrib/ Extension documentation]
+* [http://hackage.haskell.org/package/xmonad-contrib/ Extension documentation]
 
 ==When I start xmonad, nothing happens.==
 
@@ -47,7 +47,6 @@ xmonad is also availble pre-packaged for many distributions:
 * [http://recipes.gobolinux.org/r/?list=XMonad Gobo]
 * [http://nix.cs.uu.nl/nixos/ NixOS]
 * [http://codex.sourcemage.org/stable/windowmanagers/xmonad/ Source Mage]
-* [http://code.haskell.org/~arossato/xmonad-slack/ Slackware]
 
 Using your distro package is almost always preferred.
 
@@ -98,7 +97,7 @@ menu in gdm/kdm.
 
 For instructions on using gdm to launch a full GNOME session with xmonad as
 the window manager
-[http://haskell.org/haskellwiki/Xmonad/Using_xmonad_in_Gnome#Starting_GNOME_with_xmonad read this].
+[Using_xmonad_in_Gnome#Starting_GNOME_with_xmonad read this].
 
 ===Compiling xmonad on PowerPC and compiler is not interactive===
     
@@ -112,17 +111,11 @@ Now you can:
     ./Setup configure
     ./Setup build
     sudo ./Setup install
-    
-If during the build process ghc complains about the "impossible
-happening", and mentions that you should change something to "-fvia-C",
-just edit the *.cabal file replacing the line that sets the arguments
-for ghc, changing "-fasm" to "-fvia-C".
 
 === How do I uninstall xmonad? ===
 
 If you have installed xmonad using your package manager, then just use it.
 The following applies if you have built xmonad from source code (either darcs or stable release). Let's assume you've installed xmonad to 
-
 the <code>$PREFIX</code> (that is, gave <code>--prefix=$PREFIX</code> argument to <code>Setup.lhs configure</code>). If unsure, try your 
 
 <code>$HOME</code> and <code>/usr/local</code> as <code>$PREFIX</code>.
@@ -146,7 +139,7 @@ Ensure that ghc, and the xmonad executable are both in the environment PATH from
 
 The mod-q action calls the xmonad binary to recompile itself, so if your display manager is starting it with /path/to/xmonad you'll also have to edit your xmonad.hs mod-q binding to use the full path and restart X (or in newer versions use 'xmonad --restart') to restart xmonad with the new mod-q full path binding.
 
-'''If you recently changed ghc versions''' see [[#Upgraded GHC and now xmonad xmonad-contrib etc are not found]]
+'''If you recently changed ghc versions''' see [[Frequently-asked-questions#Upgraded GHC and now xmonad xmonad-contrib etc are not found]]
 
 ===Configuring xmonad requires GHC, which is 200MB!===
 
@@ -162,11 +155,11 @@ This is possible. However ghc needs to know where the sandbox is, so that your c
 
 By creating and editing the ~/.xmonad/xmonad.hs file, a Haskell source file.
 
-You can use any Haskell you want in this module. The xmonad-contrib package contains many [http://xmonad.org/xmonad-docs/xmonad-contrib/ extension modules] to make customizing xmonad easier. To have your changes take effect, save the xmonad.hs and either restart (mod-q) or exit X and log back in.
+You can use any Haskell you want in this module. The xmonad-contrib package contains many [http://hackage.haskell.org/package/xmonad-contrib/ extension modules] to make customizing xmonad easier. To have your changes take effect, save the xmonad.hs and either restart (mod-q) or exit X and log back in.
 
-[[Xmonad/Config_archive|Example configurations]] are available on the wiki.
+[[Config_archive|Example configurations]] are available on the wiki.
     
-For extensive information on configuring, see the links at the top of this page, and [http://haskell.org/haskellwiki/Xmonad/General_xmonad.hs_config_tips the configuration tips] page.
+For extensive information on configuring, see the links at the top of this page, and [General_xmonad.hs_config_tips|the configuration tips] page.
 
 ===Rebinding the mod key (Alt conflicts with other apps; I want the ___ key!)===
 
@@ -194,11 +187,11 @@ main = xmonad defaultConfig
 </haskell>
 
 ===Multi head and workspaces (desktops)===
-See also [[#Multi_head_or_xinerama_troubles|xinerama troubles]] if your multi-head setup doesn't behave as described below.
+See also [[Frequently-asked-questions#Multi_head_or_xinerama_troubles|xinerama troubles]] if your multi-head setup doesn't behave as described below.
 
 XMonad's defaults with multiple monitors may seem confusing and chaotic until explained and illustrated. First we'll look at how things work by default, then at common workspace keybinding customizations.
 
-To ''focus'' visible workspaces rather than ''swapping'' their screens modify your keybindings as shown in [[#Replacing greedyView with view|the next section below]]. See the section about [[#Other multi head customizations|other customizations]] to give each monitor its own set of workspaces.
+To ''focus'' visible workspaces rather than ''swapping'' their screens modify your keybindings as shown in [[Frequently-asked-questions#Replacing greedyView with view|the next section below]]. See the section about [[#Other multi head customizations|other customizations]] to give each monitor its own set of workspaces.
 
 The xmonad man page nicely summarizes how multi-head works by default:
 :When running with multiple monitors (Xinerama, TwinView, xrandr), each screen has exactly one workspace visible. Pressing '''<code>mod-{w,e,r}</code>''' switches the focus between screens, while pressing '''<code>shift-mod-{w,e,r}</code>''' moves the current window to that screen. When xmonad starts, workspace 1 is on screen 1, workspace 2 is on screen 2, etc. When switching workspaces to one that is already visible, the current and visible workspaces are swapped.

@@ -7,55 +7,54 @@ This is the [http://xmonad.org xmonad] users' wiki.
 
 === Configuration help ===
 
-* [[/Screenshots|screenshot gallery]]: screenshots contributed by xmonad users illustrating many layouts. show off your own setup!
-* [[/Installing xmonad|installing xmonad]]: platform-specific instructions for how to install xmonad
-* '''[[/Config archive|config archive]]''': a collection of xmonad.hs files from real, live xmonad users -- feel free to read them for ideas, use or adapt them as you see fit, or upload your own
-** [[/Config archive|heavily commented template style config file for the latest release of xmonad]]
-** [http://code.haskell.org/xmonad/man/xmonad.hs an example of customizing all settings for the development (darcs) version of xmonad] DON'T USE THIS DIRECTLY; it is the same as <code>import XMonad; main = xmonad defaultConfig</code> except that it prevents you from seeing the result of xmonad upgrades.
-** [[/General xmonad.hs config tips|general tips and tricks for configuring xmonad.hs]]: (>= xmonad-0.8)
+* [[Screenshots|screenshot gallery]]: screenshots contributed by xmonad users illustrating many layouts. show off your own setup!
+* [[Installing xmonad|installing xmonad]]: platform-specific instructions for how to install xmonad
+* '''[[Config archive|config archive]]''': a collection of xmonad.hs files from real, live xmonad users -- feel free to read them for ideas, use or adapt them as you see fit, or upload your own
+** [[Config archive|heavily commented template style config file for the latest release of xmonad]]
+** [[General xmonad.hs config tips|general tips and tricks for configuring xmonad.hs]]: (>= xmonad-0.8)
 * desktop environments
-** [[/Basic Desktop Environment Integration|basic desktop environment integration]] (>= xmonad-0.8)
-** [[/Using xmonad in MATE|MATE integration]]
-** [[/Using xmonad in Unity 2D|unity 2d integration]]
-** [[/Using xmonad in KDE|kde integration]]
-** [[/Using xmonad in XFCE|xfce integration]] -- needs updating
-** [[/Using xmonad in LXDE|lxde integration]]
-** [[/Using xmonad on Apple OSX|apple osx integration]]
-** [[/Config archive/Running multiple xsessions at once|Running multiple xsessions at once]]
+** [[Basic Desktop Environment Integration|basic desktop environment integration]] (>= xmonad-0.8)
+** [[Using xmonad in MATE|MATE integration]]
+** [[Using xmonad in Unity 2D|unity 2d integration]]
+** [[Using xmonad in KDE|kde integration]]
+** [[Using xmonad in XFCE|xfce integration]] -- needs updating
+** [[Using xmonad in LXDE|lxde integration]]
+** [[Using xmonad on Apple OSX|apple osx integration]]
+** [[Config archive/Running multiple xsessions at once|Running multiple xsessions at once]]
 * OS-specific instructions
-** [[/Using xmonad on OLPC XO|olpc xo tips]]
+** [[Using xmonad on OLPC XO|olpc xo tips]]
 ** [http://wiki.archlinux.org/index.php/XMonad using xmonad on Arch Linux]
-** [[/Using xmonad in Ubuntu|using xmonad in Ubuntu]]
-** [[/Using xmonad in Lubuntu|using xmonad in Lubuntu]]
+** [[Using xmonad in Ubuntu|using xmonad in Ubuntu]]
+** [[Using xmonad in Lubuntu|using xmonad in Lubuntu]]
 ** [http://wiki.gentoo.org/wiki/Xmonad using xmonad on Gentoo]
 
 === Tutorials ===
 
 * [http://xmonad.org/tour.html guided tour of xmonad for users]
-* [[/Config_archive/John_Goerzen's_Configuration|step-by-step configuration guide including xmobar status bar setup]]
+* [[Config_archive/John_Goerzen's_Configuration|step-by-step configuration guide including xmobar status bar setup]]
 * [http://ro-che.info/docs/xmonad/ tutorial in Russian]
 * [http://tombuntu.com/index.php/2009/03/17/introduction-to-the-xmonad-tiling-window-manager tombuntu's introduction to xmonad]
-* [[/xmonad development tutorial|xmonad development tutorial]]
-* [[/Guided tour of the xmonad source|guided tour of the xmonad source]]
+* [[xmonad development tutorial|xmonad development tutorial]]
+* [[Guided tour of the xmonad source|guided tour of the xmonad source]]
 * [http://www.youtube.com/watch?v=63MpfyZUcrU video tour of the source]
 
 === Documentation ===
 
 * Change log summaries
-::[[/Notable changes since 0.13|notable changes since 0.13]]
-::[[/Notable changes since 0.12|notable changes since 0.12]]
-::[[/Notable changes since 0.11|notable changes since 0.11]]
-::[[/Notable changes since 0.10|notable changes since 0.10]]
-::[[/Notable changes since 0.9|notable changes since 0.9]]
-::[[/Notable changes since 0.8|notable changes since 0.8]]
-::[[/Notable changes since 0.7|notable changes since 0.7]]
-::[[/Notable changes since 0.6|notable changes since 0.6]]
+::[[Notable changes since 0.13|notable changes since 0.13]]
+::[[Notable changes since 0.12|notable changes since 0.12]]
+::[[Notable changes since 0.11|notable changes since 0.11]]
+::[[Notable changes since 0.10|notable changes since 0.10]]
+::[[Notable changes since 0.9|notable changes since 0.9]]
+::[[Notable changes since 0.8|notable changes since 0.8]]
+::[[Notable changes since 0.7|notable changes since 0.7]]
+::[[Notable changes since 0.6|notable changes since 0.6]]
 * [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Doc-Extending.html overview of xmonad-contrib extensions plus how to edit configuration] -- needs updating
 * [http://xmonad.org/documentation.html xmonad.org documentation links]
-* [[/Key codes|links to key code listings]]
-* [[/Mutable state in contrib modules or xmonad.hs|mutable state in contrib modules or xmonad.hs]]
-* [[/startup|How xmonad startup works]]
-* [[/ghci|Loading xmonad in ghci]]
+* [[Key codes|links to key code listings]]
+* [[Mutable state in contrib modules or xmonad.hs|mutable state in contrib modules or xmonad.hs]]
+* [[startup|How xmonad startup works]]
+* [[ghci|Loading xmonad in ghci]]
 
 ===Keybindings cheatsheets===
 Classical ([http://github.com/xmonad/xmonad/wiki/images/Xmbindings.svg Inkscape svg version] to modify with your custom bindings):
