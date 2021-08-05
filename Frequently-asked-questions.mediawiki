@@ -7,7 +7,7 @@
 
 * [http://xmonad.org/intro.html Building xmonad]
 * [http://xmonad.org/contrib.html Configuring and extending xmonad]
-* [http://hackage.haskell.org/package/xmonad-contrib/ Extension documentation]
+* [http://hackage.haskell.org/package/xmonad-contrib Extension documentation]
 
 ==When I start xmonad, nothing happens.==
 
@@ -17,15 +17,15 @@ Don't panic, this is expected behavior.  XMonad is a minimal window manager, mea
 
 ===What build dependencies does xmonad have?===
 
-The [http://hackage.haskell.org/cgi-bin/hackage-scripts/package/xmonad hackage page for xmonad] lists all dependencies, including:
+The [http://hackage.haskell.org/package/xmonad hackage page for xmonad] lists all dependencies, including:
 
 * Standard Haskell libraries (you might already have these installed):
-** [http://hackage.haskell.org/cgi-bin/hackage-scripts/package/Cabal Cabal]
-** [http://hackage.haskell.org/cgi-bin/hackage-scripts/package/mtl mtl]
-** [http://hackage.haskell.org/cgi-bin/hackage-scripts/package/unix unix]
+** [http://hackage.haskell.org/package/Cabal Cabal]
+** [http://hackage.haskell.org/package/mtl mtl]
+** [http://hackage.haskell.org/package/unix unix]
 
 * Haskell X11 bindings:
-** [http://hackage.haskell.org/cgi-bin/hackage-scripts/package/X11 X11]
+** [http://hackage.haskell.org/package/X11 X11]
 
 * C libraries:
 ** libX
@@ -117,7 +117,6 @@ Now you can:
 If you have installed xmonad using your package manager, then just use it.
 The following applies if you have built xmonad from source code (either darcs or stable release). Let's assume you've installed xmonad to 
 the <code>$PREFIX</code> (that is, gave <code>--prefix=$PREFIX</code> argument to <code>Setup.lhs configure</code>). If unsure, try your 
-
 <code>$HOME</code> and <code>/usr/local</code> as <code>$PREFIX</code>.
 
   rm  -f $PREFIX/bin/xmonad
@@ -155,11 +154,11 @@ This is possible. However ghc needs to know where the sandbox is, so that your c
 
 By creating and editing the ~/.xmonad/xmonad.hs file, a Haskell source file.
 
-You can use any Haskell you want in this module. The xmonad-contrib package contains many [http://hackage.haskell.org/package/xmonad-contrib/ extension modules] to make customizing xmonad easier. To have your changes take effect, save the xmonad.hs and either restart (mod-q) or exit X and log back in.
+You can use any Haskell you want in this module. The xmonad-contrib package contains many [http://hackage.haskell.org/package/xmonad-contrib extension modules] to make customizing xmonad easier. To have your changes take effect, save the xmonad.hs and either restart (mod-q) or exit X and log back in.
 
 [[Config_archive|Example configurations]] are available on the wiki.
     
-For extensive information on configuring, see the links at the top of this page, and [General_xmonad.hs_config_tips|the configuration tips] page.
+For extensive information on configuring, see the links at the top of this page, and [[General_xmonad.hs_config_tips|the configuration tips]] page.
 
 ===Rebinding the mod key (Alt conflicts with other apps; I want the ___ key!)===
 
@@ -191,7 +190,7 @@ See also [[Frequently-asked-questions#Multi_head_or_xinerama_troubles|xinerama t
 
 XMonad's defaults with multiple monitors may seem confusing and chaotic until explained and illustrated. First we'll look at how things work by default, then at common workspace keybinding customizations.
 
-To ''focus'' visible workspaces rather than ''swapping'' their screens modify your keybindings as shown in [[Frequently-asked-questions#Replacing greedyView with view|the next section below]]. See the section about [[#Other multi head customizations|other customizations]] to give each monitor its own set of workspaces.
+To ''focus'' visible workspaces rather than ''swapping'' their screens modify your keybindings as shown in [[Frequently-asked-questions#Replacing greedyView with view|the next section below]]. See the section about [[Frequently-asked-questions#Other multi head customizations|other customizations]] to give each monitor its own set of workspaces.
 
 The xmonad man page nicely summarizes how multi-head works by default:
 :When running with multiple monitors (Xinerama, TwinView, xrandr), each screen has exactly one workspace visible. Pressing '''<code>mod-{w,e,r}</code>''' switches the focus between screens, while pressing '''<code>shift-mod-{w,e,r}</code>''' moves the current window to that screen. When xmonad starts, workspace 1 is on screen 1, workspace 2 is on screen 2, etc. When switching workspaces to one that is already visible, the current and visible workspaces are swapped.
@@ -220,12 +219,12 @@ The xmonad man page nicely summarizes how multi-head works by default:
     [1 ] [4*] -- mod-w --> [1*] [4 ] -- mod-4 --> [1 ] [4*]
 </pre>
 
-<hask>view</hask> users may also want to add key bindings such as shiftNextScreen and swapNextScreen from the xmonad-contrib extension [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Actions-CycleWS.html XMonad.Actions.CycleWS].
+<hask>view</hask> users may also want to add key bindings such as shiftNextScreen and swapNextScreen from the xmonad-contrib extension [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Actions-CycleWS.html XMonad.Actions.CycleWS].
 
 ====Replacing greedyView with view====
 Here is an example of changing your workspace switching bindings to use <hask>view</hask> rather than <hask>greedyView</hask> '''using XMonad.Util.EZConfig's additionalKeysP:''' 
 
-(See [http://hackage.haskell.org/packages/archive/xmonad-contrib/latest/doc/html/XMonad-Util-EZConfig.html contrib docs for EZConfig] for more details)
+(See [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Util-EZConfig.html contrib docs for EZConfig] for more details)
 
 <haskell>
 import XMonad
@@ -273,11 +272,11 @@ myKeys =
 </haskell>
 
 ====Other multi head customizations====
-By default, XMonad doesn't link all your monitor screens into one workspace like Gnome and friends, neither does it use a model like dwm's where each monitor has its own set of workspaces. To set up dwm style workspaces for each screen, see (0.9 or greater) [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Layout-IndependentScreens.html Layout.IndependentScreens]
+By default, XMonad doesn't link all your monitor screens into one workspace like Gnome and friends, neither does it use a model like dwm's where each monitor has its own set of workspaces. To set up dwm style workspaces for each screen, see (0.9 or greater) [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Layout-IndependentScreens.html Layout.IndependentScreens]
 
 ==== Screens are in wrong order ====
-With xmonad-contrib newer than 0.8.*, (darcs version), see also
-[http://haskell.org/haskellwiki/Xmonad/Notable_changes_since_0.8 XMonad.Actions.PhysicalScreens]
+With xmonad-contrib newer than 0.8.*, (git version), see also
+[[Notable_changes_since_0.8|XMonad.Actions.PhysicalScreens]]
 
 Sometimes drivers don't do what you want, and your screens left to right are something
 weird like 1 0 2, so your mod-{w,e,r} bindings are messed up. Your driver may provide a utility to set screen order, but if not, or if you just don't want to mess with
@@ -333,7 +332,7 @@ If you are using > xmonad-0.7, you can use the already defined XMonad.Actions.Up
 myLogHook = dynamicLogWithPP .... >> updatePointer
 </haskell>
 
-For xmonad-0.7, in your config, import [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Actions-Warp.html XMonad.Actions.Warp] from Xmonad contrib and 
+For xmonad-0.7, in your config, import [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Actions-Warp.html XMonad.Actions.Warp] from Xmonad contrib and 
 
 add this function:
 <haskell>
@@ -363,7 +362,7 @@ Yes. The Hooks.DynamicLog and Hooks.ManageDocks modules are your friends for thi
 
 Arbitrary external programs may be used as a statusbar. See for example
 [https://github.com/robm/dzen dzen] or
-[http://hackage.haskell.org/cgi-bin/hackage-scripts/package/xmobar xmobar], an
+[http://hackage.haskell.org/package/xmobar xmobar], an
 extensible status bar.
 
 xmonad lets you use any application as a 'statusbar', as long as it is
@@ -377,17 +376,17 @@ with
 
 '''If, like xclock, your app doesn't set wm strut properties''', so that ManageDocks and avoidStruts automatically leaves a gap, '''you can do it manually. Import the Layout.Gaps module and, set a gap of, e.g. (30,0,0,0), in xmonad.hs.'''  A similar trick can be done for xsystray.
 
-Also see the [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Layout-Monitor.html Layout.Monitor] module.
+Also see the [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Layout-Monitor.html Layout.Monitor] module.
 
-You can see screenshots of statusbars on [[Xmonad/Screenshots|the screenshots page]].
+You can see screenshots of statusbars on [[Screenshots|the screenshots page]].
 
-You can also use [http://haskell.org/haskellwiki/Xmonad/Using_xmonad_in_Gnome Gnome] or KDE trays and menus with xmonad. The [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Hooks-EwmhDesktops.html Hooks.EwmhDesktops], [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Config-Desktop.html Config.Desktop], [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Config-Gnome.html Config.Gnome], [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Config-Kde.html Config.Kde], etc. modules make desktop environment status bars more useful with xmonad.
+You can also use [[Using_xmonad_in_Gnome|Gnome]] trays and menus with xmonad. The [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Hooks-EwmhDesktops.html Hooks.EwmhDesktops], [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Config-Desktop.html Config.Desktop], [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Config-Gnome.html Config.Gnome], [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Config-Kde.html Config.Kde], etc. modules make desktop environment status bars more useful with xmonad.
 
 To display xmonad logHook output in gnome-panel, see [http://uhsure.com/xmonad-log-applet.html xmonad log applet].
 
 ==== [https://github.com/robm/dzen dzen] status bars ==== 
 
-xmonad's XMonadContrib library comes with a
+xmonad's contrib library comes with a
 really easy function for getting a status bar working with dzen. To use
 it, simply have a ~/.xmonad/xmonad.hs containing:
 <haskell>
@@ -400,7 +399,7 @@ it, simply have a ~/.xmonad/xmonad.hs containing:
 	main = dzen xmonad
 </haskell>
 which will launch xmonad with dzen2 if found, set up with nice colours
-and workspace information. See [[Xmonad/Config_archive/Don%27s_xmonad.hs|Don's config example]] for more information or [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Hooks-DynamicLog.html#v%3Adzen   DynamicLog dzen's] documentation.
+and workspace information. See [[Config_archive/Don%27s_xmonad.hs|Don's config example]] for more information or [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Hooks-DynamicLog.html#v%3Adzen   DynamicLog dzen's] documentation.
 
 There is an excellent command-line option and in-text command reference for the SVN version of dzen2 [http://dzen.geekmode.org/dwiki/doku.php?id=dzen:command-and-option-list here]
 
@@ -410,23 +409,23 @@ Gkrellm does not behave like a dock by default. However, there is an option in <
 
 Unfortunately gkrellm usually won't hide under other windows regardless of any combination of <code>above</code> and <code>below</code> options in said config file. Opening and closing the gkrellm config usually resolves this (right click the top of gkrellm and select Configure.. from the menu).
 
-In xmonad-darcs (will release as xmonad-0.9) the Layout.Monitor module may be helpful.
+The Layout.Monitor module may be helpful.
 
 ====Make space for a panel dock or tray====
 
-[http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Hooks-ManageDocks.html ManageDocks] makes it possible for Xmonad to work with panels in the way they expect, automatically leaving the appropriate amount of room for them at the edges of the screen. ''ManageDocks'' has been enabled in the example configuration above. By itself, configuration looks like this:
+[http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Hooks-ManageDocks.html ManageDocks] makes it possible for Xmonad to work with panels in the way they expect, automatically leaving the appropriate amount of room for them at the edges of the screen. ''ManageDocks'' has been enabled in the example configuration above. By itself, configuration looks like this:
 
 <haskell>
 import XMonad
 import XMonad.Hooks.ManageDocks
-main = xmonad defaultConfig
-              { manageHook = manageDocks <+> manageHook defaultConfig
-              , layoutHook = avoidStruts  $  layoutHook defaultConfig
+main = xmonad (docks def)
+              {
+              layoutHook = avoidStruts  $  layoutHook defaultConfig
               }
 </haskell>
 
 === Make new windows appear 'below' rather than 'above' the current window ===
-See also the [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Hooks-InsertPosition.html Hooks.InsertPosition] module for placement hooks other than W.SwapDown to use in stack order manageHooks.
+See also the [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Hooks-InsertPosition.html Hooks.InsertPosition] module for placement hooks other than W.SwapDown to use in stack order manageHooks.
 
 ==== Force a few tiled windows down ====
 If you only need to position a few windows below rather than above, and can specify window properties that will avoid matching floating dialogs, etc. then adding a few swapDown manageHooks (or similar from Hooks.InsertPosition referenced above) should do the trick.
@@ -444,7 +443,7 @@ main = xmonad defaultConfig
 </haskell>
 
 ==== Limit windows forced down by using composeOne ====
-To position as many windows as possible below the focus while avoiding problems with z-order while using multiple floating windows, use [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Hooks-ManageHelpers.html Hooks.ManageHelpers] composeOne and (-?>) in place of composeAll and (-->) to specify hooks that only fire if earlier ones have not matched. You can use this to add swapDown last in your composeOne list, so that it's applied only to windows that haven't earlier been floated or identified as transient or dialog windows.
+To position as many windows as possible below the focus while avoiding problems with z-order while using multiple floating windows, use [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Hooks-ManageHelpers.html Hooks.ManageHelpers] composeOne and (-?>) in place of composeAll and (-->) to specify hooks that only fire if earlier ones have not matched. You can use this to add swapDown last in your composeOne list, so that it's applied only to windows that haven't earlier been floated or identified as transient or dialog windows.
 
 <haskell>
 import XMonad
@@ -555,11 +554,11 @@ myManageHooks = composeAll
     -- skipped
     ]
 </haskell>
-If you have multi-head and the focusDown hook doesn't work for you, in darcs xmonad/xmonad-contrib (greater than 0.9.1) XMonad.Hooks.EwmhDesktops has a fullscreenEventHook that is also worth a try. Add it to any existing handleEventHook with <+>, or simply use it as your handleEventHook if you don't already have one. This also is useful for people who prefer tiling mplayer when not fullscreened, or use totem, vlc, or other players that require something like fullscreenEventHook to work at all.
+If you have multi-head and the focusDown hook doesn't work for you, XMonad.Hooks.EwmhDesktops has a fullscreenEventHook that is also worth a try. Add it to any existing handleEventHook with <+>, or simply use it as your handleEventHook if you don't already have one. This also is useful for people who prefer tiling mplayer when not fullscreened, or use totem, vlc, or other players that require something like fullscreenEventHook to work at all.
 
 === Floating a window or sending it to a specific workspace by default ===
 
-See [[Xmonad/General_xmonad.hs_config_tips | General xmonad.hs config tips]] regarding manageHook, and the section [[#I need to find the class title or some other X property of my program | here]] about 'xprop' for this.
+See [[General_xmonad.hs_config_tips | General xmonad.hs config tips]] regarding manageHook, and the section [[Frequently-asked-questions#I need to find the class title or some other X property of my program | here]] about 'xprop' for this.
 
 ===Startup programs===
 
@@ -592,7 +591,7 @@ Use manageHook to arrange your programs on different workspaces by matching vari
 
 ===Using floating windows===
 Use the regular swap or focus up and down to navigate them, and regular mod-enter to raise a window to the front. For a mod-enter binding, the darcs shiftMaster works better than swapMaster if you use multiple floats over tiled windows. See also this
-[[#Force_all_new_windows_down|swapDown manage hook warning]] above. If you use that manageHook on all windows you will create new floats behind existing ones. If you use lots of floats for some reason for better float usability see SimpleFloat layout, FloatKeys, Hooks.Place, and Config.Bluetile in xmonad-contrib.
+[[Frequently-asked-questions#Force_all_new_windows_down|swapDown manage hook warning]] above. If you use that manageHook on all windows you will create new floats behind existing ones. If you use lots of floats for some reason for better float usability see SimpleFloat layout, FloatKeys, Hooks.Place, and Config.Bluetile in xmonad-contrib.
 
 ===Setting the X cursor===
 
@@ -614,7 +613,7 @@ around by setting the cursor, as above.
 
 === Removing the borders around mplayer ===
 
-You can also use the fullscreen layout, with the [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Layout-NoBorders.html NoBorders] smartBorders layout modifier, which automatically takes care of most cases.
+You can also use the fullscreen layout, with the [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Layout-NoBorders.html NoBorders] smartBorders layout modifier, which automatically takes care of most cases.
 
 To add 'smartBorders' to the default tiling modes:
 <haskell>
@@ -630,7 +629,7 @@ To add 'smartBorders' to the default tiling modes:
 
 
 
-You can also remove borders with a key binding using [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Actions-NoBorders.html Actions.NoBorders] extension. There's drawback: you need manually remove border any time you launch mplayer.
+You can also remove borders with a key binding using [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Actions-NoBorders.html Actions.NoBorders] extension. There's drawback: you need manually remove border any time you launch mplayer.
 
 Although this action should be able to be automated, unfortunately you cannot
 currently use manageHook for this purpose. That's because borders are drawn
@@ -698,9 +697,9 @@ example:
 stringProperty "WM_WINDOW_ROLE" =? "presentationWidget" --> doFloat
 </pre>
 
-For non-string properties, try [http://xmonad.org/xmonad-docs/xmonad-contrib/XMonad-Hooks-ManageHelpers.html XMonad.Hooks.ManageHelpers].
+For non-string properties, try [http://hackage.haskell.org/package/xmonad-contrib/latest/docs/XMonad-Hooks-ManageHelpers.html XMonad.Hooks.ManageHelpers].
 
-Consult the [http://xmonad.org/xmonad-docs/xmonad/XMonad-ManageHook.html XMonad.ManageHook] documentation for more information.
+Consult the [http://hackage.haskell.org/package/xmonad/latest/docs/XMonad-ManageHook.html XMonad.ManageHook] documentation for more information.
 
 ==== A handy script to print out window information ====
 
