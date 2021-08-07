@@ -703,8 +703,7 @@ Consult the [http://hackage.haskell.org/package/xmonad/latest/docs/XMonad-Manage
 
 ==== A handy script to print out window information ====
 
-This script will print window information (if available) in formats usable within <tt>xmonad.hs</tt>. It is also included in the $src/XMonadContrib/scripts directory with
-darcs XMonadContrib (>= 0.10).
+This script will print window information (if available) in formats usable within <tt>xmonad.hs</tt>. It is also included in the xmonad-contrib/scripts directory.
 
  #! /bin/sh
  exec xprop -notype \
